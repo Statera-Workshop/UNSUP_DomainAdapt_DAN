@@ -1,0 +1,17 @@
+{
+ "name": "uab_dan",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.1605,
+ "chance": 0.029,
+ "first10_loss": 0.9795,
+ "last10_loss": 0.07824,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:56",
+ "notes": "DAN (Long et al. 2015): CE + 1.0 multi-kernel MMD (5 Gaussian kernels around the median distance) on the bottleneck features; source 26716 labelled, target 26716 unlabelled corrupted, test 6699; 3000 steps, source-only reference with the same budget; seed 777"
+}
